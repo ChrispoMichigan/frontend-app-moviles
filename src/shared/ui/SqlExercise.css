@@ -1,0 +1,60 @@
+.sql-exercise {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.sql-exercise-counter {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+}
+
+.sql-exercise-prompt {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--color-text);
+}
+
+.sql-exercise.is-completed {
+  opacity: 0.85;
+}
+
+.sql-exercise-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sql-exercise-feedback {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 14px;
+}
+
+.sql-exercise-feedback.is-success {
+  color: var(--color-success);
+}
+
+.sql-exercise-feedback.is-error {
+  color: var(--color-danger);
+}
+
+.sql-exercise-error-detail {
+  margin: -4px 0 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,98 @@
+.login-content {
+  --background: var(--color-bg);
+}
+
+.login-screen {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  padding: 24px;
+  text-align: center;
+}
+
+.login-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-primary);
+}
+
+.login-brand h1 {
+  font-family: var(--font-display);
+  font-size: 32px;
+  margin: 0;
+  color: var(--color-text);
+}
+
+.login-tagline {
+  font-family: var(--font-body);
+  color: var(--color-text-muted);
+  font-size: 15px;
+  margin: 0;
+}
+
+.login-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 320px;
+}
+
+.login-error {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--color-danger);
+  text-align: center;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.login-wordmark {
+  animation: rise-in 420ms var(--ease-out) both;
+}
+
+.login-tagline {
+  animation: rise-in 420ms var(--ease-out) 80ms both;
+}
+
+.login-actions {
+  animation: rise-in 420ms var(--ease-out) 160ms both;
+}
+
+/* Reduced motion: se mantiene un fade de opacidad (ayuda a la comprension de que
+   algo aparecio), se quita el movimiento/translateY. */
+@media (prefers-reduced-motion: reduce) {
+  .login-wordmark {
+    animation: fade-in 200ms ease both;
+  }
+  .login-tagline {
+    animation: fade-in 200ms ease 80ms both;
+  }
+  .login-actions {
+    animation: fade-in 200ms ease 160ms both;
+  }
+}

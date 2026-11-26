@@ -1,0 +1,33 @@
+.sql-editor .cm-editor {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+}
+
+.sql-editor .cm-editor.cm-focused {
+  outline: 2px solid var(--color-primary-tint);
+  outline-offset: 2px;
+}
+
+.sql-editor .cm-scroller {
+  padding: 10px 12px;
+  overflow-x: auto;
+}
+
+.sql-editor .cm-content {
+  caret-color: var(--color-primary);
+  padding: 0;
+}
+
+.sql-editor .cm-placeholder {
+  color: var(--color-text-muted);
+}
+
+.sql-editor.is-readonly .cm-editor {
+  border: none;
+  background: transparent;
+}
+
+.sql-editor.is-readonly .cm-scroller {
+  padding: 0;
+}

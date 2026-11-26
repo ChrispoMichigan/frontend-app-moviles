@@ -1,2 +1,54 @@
-/* For information on how to create your own theme, please refer to:
-http://ionicframework.com/docs/theming/ */
+/* Tema oscuro fijo de Learn DB. Referencia: https://ionicframework.com/docs/theming/ */
+
+:root {
+  /* Paleta */
+  --color-bg: #0b1220;
+  --color-surface: #121c2f;
+  --color-border: #26324a;
+  --color-text: #eef2f9;
+  --color-text-muted: #8a94ab;
+
+  --color-primary: #22d3ee;
+  --color-primary-shade: #0e7490; /* "labio" 3D mas oscuro */
+  --color-primary-tint: #67e8f9;
+
+  --color-success: #4ade80; /* hook para racha/correcto, no usado todavia */
+  --color-success-shade: #16a34a;
+  --color-danger: #f87171; /* hook para error, no usado todavia */
+  --color-danger-shade: #dc2626;
+
+  /* Tipografia */
+  --font-display: 'Fredoka Variable', 'Fredoka', sans-serif;
+  --font-body: 'Inter Variable', 'Inter', sans-serif;
+
+  /* Formas */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --btn-3d-lip: 6px;
+
+  /* Easing: curva propia, mas marcada que el "ease-out" generico de CSS */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+
+  /* Mapeo a variables nativas de Ionic para que status bar/toolbar/items combinen */
+  --ion-background-color: var(--color-bg);
+  --ion-background-color-rgb: 11, 18, 32;
+  --ion-text-color: var(--color-text);
+  --ion-text-color-rgb: 238, 242, 249;
+  --ion-border-color: var(--color-border);
+  --ion-toolbar-background: var(--color-surface);
+  --ion-item-background: var(--color-surface);
+  --ion-font-family: var(--font-body);
+
+  --ion-color-primary: var(--color-primary);
+  --ion-color-primary-rgb: 34, 211, 238;
+  --ion-color-primary-contrast: var(--color-bg);
+  --ion-color-primary-contrast-rgb: 11, 18, 32;
+  --ion-color-primary-shade: var(--color-primary-shade);
+  --ion-color-primary-tint: var(--color-primary-tint);
+
+  --ion-color-success: var(--color-success);
+  --ion-color-success-shade: var(--color-success-shade);
+  --ion-color-danger: var(--color-danger);
+  --ion-color-danger-shade: var(--color-danger-shade);
+}

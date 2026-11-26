@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T00:00:00Z",
+  "title": "Design System: Learn DB",
+  "extensions": {
+    "colorMeta": {
+      "primary": { "role": "primary", "displayName": "Query Cyan", "canonical": "#22d3ee" },
+      "primary-shade": { "role": "primary-shade", "displayName": "Deep Terminal Teal", "canonical": "#0e7490" },
+      "primary-tint": { "role": "primary-tint", "displayName": "Cyan Glow", "canonical": "#67e8f9" },
+      "neutral-bg": { "role": "neutral", "displayName": "Void Navy", "canonical": "#0b1220" },
+      "neutral-surface": { "role": "neutral", "displayName": "Console Panel", "canonical": "#121c2f" },
+      "neutral-border": { "role": "neutral", "displayName": "Faint Circuit Line", "canonical": "#26324a" },
+      "neutral-text": { "role": "neutral", "displayName": "Terminal White", "canonical": "#eef2f9" },
+      "neutral-text-muted": { "role": "neutral", "displayName": "Dim Readout", "canonical": "#8a94ab" },
+      "success": { "role": "success", "displayName": "Correct Green", "canonical": "#4ade80" },
+      "danger": { "role": "danger", "displayName": "Error Red", "canonical": "#f87171" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display (Fredoka)", "purpose": "Wordmark y titulos de una linea. Nunca parrafos." },
+      "body": { "displayName": "Body (Inter)", "purpose": "Labels de botones y todo texto de contenido futuro." },
+      "label": { "displayName": "Label (Inter, 15px)", "purpose": "Texto secundario/muted, ej. el tagline bajo el wordmark." },
+      "mono": { "displayName": "Mono (stack del sistema)", "purpose": "Datos tabulares y codigo SQL. Nunca prosa." }
+    },
+    "shadows": [
+      { "name": "btn-3d-lip", "value": "0 6px 0 0 var(--color-primary-shade)", "purpose": "Labio inferior solido del boton 3D; colapsa a 0 0 0 0 en :active." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.23, 1, 0.32, 1)", "purpose": "Entrada de elementos y feedback de presion de botones." }
+    ],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Primary Button (3D)",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Boton arcade de alta atencion: fondo Query Cyan, labio inferior solido que colapsa al presionar.",
+      "html": "<button class=\"ds-btn-primary\"><span class=\"ds-btn-primary-icon\">●</span><span>Google</span></button>",
+      "css": ".ds-btn-primary { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; padding:16px 20px; border:none; border-radius:24px; background:#22d3ee; color:#0b1220; font-weight:700; font-size:16px; box-shadow:0 6px 0 0 #0e7490; transition:transform 120ms cubic-bezier(0.23,1,0.32,1), box-shadow 120ms cubic-bezier(0.23,1,0.32,1); cursor:pointer; } .ds-btn-primary:focus-visible { outline:2px solid #67e8f9; outline-offset:2px; } .ds-btn-primary:active { transform:translateY(6px); box-shadow:0 0 0 0 #0e7490; }"
+    },
+    {
+      "name": "Secondary Button (Ghost)",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Boton de baja atencion para acciones repetidas (Ejecutar, Ver solucion) sin romper The One Accent Rule.",
+      "html": "<button class=\"ds-btn-secondary\">Ejecutar</button>",
+      "css": ".ds-btn-secondary { height:40px; padding:0 16px; border:1px solid #26324a; border-radius:16px; background:#121c2f; color:#eef2f9; font-weight:600; font-size:14px; cursor:pointer; transition:transform 120ms cubic-bezier(0.23,1,0.32,1), background-color 120ms cubic-bezier(0.23,1,0.32,1); } .ds-btn-secondary:hover { background:#26324a; } .ds-btn-secondary:active { transform:scale(0.97); } .ds-btn-secondary:focus-visible { outline:2px solid #67e8f9; outline-offset:2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "La Arcade de Datos",
+    "overview": "Learn DB es una consola nocturna que se siente como una maquina arcade: fondo casi negro-azulado, un unico acento cian que hace de pantalla encendida, y controles gruesos y tactiles que invitan a presionarlos. Nada de estetica corporativa ni de dashboard serio. La densidad es baja: cada pantalla muestra pocos elementos, cada uno con un proposito claro.",
+    "keyCharacteristics": [
+      "Un solo acento de color (cian) que marca exclusivamente la accion principal.",
+      "Tema oscuro fijo, sin variante clara.",
+      "Botones robustos y juguetones: se hunden fisicamente al presionarlos.",
+      "Tipografia redondeada y llamativa solo en titulos; cuerpo neutro y legible."
+    ],
+    "rules": [
+      { "name": "The One Accent Rule", "body": "Query Cyan aparece solo en la accion principal de la pantalla. Nunca decorativo, nunca en mas de un elemento interactivo a la vez.", "section": "colors" },
+      { "name": "The Display-Is-Rare Rule", "body": "Fredoka se usa solo en el wordmark y titulos de una linea. Parrafos y texto frecuente van en Inter.", "section": "typography" },
+      { "name": "The Flat-By-Default Rule", "body": "Ninguna superficie tiene sombra en reposo. La profundidad solo aparece como respuesta a una interaccion.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do usar iconos en vez de texto largo siempre que el icono comunique lo mismo.",
+      "Do mantener Query Cyan reservado a una sola accion por pantalla.",
+      "Do mapear cualquier color nuevo a una variable en src/theme/variables.css antes de usarlo.",
+      "Do respetar prefers-reduced-motion."
+    ],
+    "donts": [
+      "Don't agregar una segunda paleta de acento.",
+      "Don't crear un boton plano para una accion principal.",
+      "Don't agregar sombras ambientales/decorativas a cards o paneles.",
+      "Don't usar Fredoka para texto de parrafo o UI de uso frecuente."
+    ]
+  }
+}

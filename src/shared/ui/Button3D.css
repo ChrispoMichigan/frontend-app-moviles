@@ -1,0 +1,36 @@
+.btn-3d {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 16px 20px; /* altura ~52px, por encima del minimo 48dp de Android */
+  border: none;
+  border-radius: var(--radius-lg);
+  background: var(--color-primary);
+  color: var(--color-bg);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 16px;
+  box-shadow: 0 var(--btn-3d-lip) 0 0 var(--color-primary-shade);
+  transform: translateY(0);
+  transition:
+    transform 120ms var(--ease-out),
+    box-shadow 120ms var(--ease-out);
+  cursor: pointer;
+}
+
+.btn-3d:active {
+  transform: translateY(var(--btn-3d-lip));
+  box-shadow: 0 0 0 0 var(--color-primary-shade);
+}
+
+.btn-3d:focus-visible {
+  outline: 2px solid var(--color-primary-tint);
+  outline-offset: 2px;
+}
+
+.btn-3d:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
